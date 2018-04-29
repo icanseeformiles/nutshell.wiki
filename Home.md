@@ -24,7 +24,7 @@ The library performs many of the data preparation and model construction tasks r
 - Handy training features including automatic learning rate adjustment, automatic model saving
 - Saves all tokenizers and numeric scalers to a single file
 - Output of hidden layer / embedding vectors useful for transfer learning and autoencoders
-- Representation class useful for manipulating vector values for visualization, clustering, and visualization
+- Representation class useful for manipulating vector values for clustering, dimension reduction and visualization
 
 ## One-Size-Fits-All Model
 
@@ -43,6 +43,7 @@ The nutshell model can accommodate most structured data.
 - Processes all individual values through a dense layer stack with dropout layers to reduce overfitting
 - Results of sequential and individual processing are merged to produce the final result
   - Separate processing for individual and sequential values reduces the need for many duplicate values in sequences
+- The resulting Keras model is exposed as a property and is available to modify and perform all available Keras functionality once the base model is built
   
 
 
