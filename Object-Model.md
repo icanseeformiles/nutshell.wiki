@@ -7,20 +7,21 @@ Contains data used by Learner and Predictor objects. Provides functions for toke
 Pass a pandas dataframe object. Optionally, pass the filename of a previously saved settings file. Do not include the .pkl extention.
 
 ### Properties
-* *input_data
-* *prep_data
-* *training_features
-* *training_labels
-* *validation_features
-* *validation_labels
-* *label_column
-* *key_column
-* *category_columns
-* *numeric_columns
-* *sequence_columns
-* *value_index
-* *index_value
-* *validation_split
-* *max_validation
-* *imputers
-* *scalers
+* label_column
+* key_column
+* category_columns
+* numeric_columns
+* sequence_columns
+* validation_split
+* max_validation
+* input_data
+* prep_data
+* value_index
+* index_value
+* imputers
+* scalers
+* training_features
+* training_labels
+* validation_features
+* validation_labels
+
