@@ -1,5 +1,5 @@
 # nutshell
-A tiny python library for deep learning with Keras
+A tiny python library for building quick deep learning prototypes with Keras
 
 ## Summary
 
