@@ -30,5 +30,8 @@ Pass a pandas dataframe object. Optionally, pass the filename of a previously sa
 
 * prepare_data()
 * split_data(shuffle=False)
-* 
+* add_false_rows()
+* save_settings()
+* load_settings()
+* write_csv()
 
