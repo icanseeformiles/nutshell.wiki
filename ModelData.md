@@ -1,8 +1,20 @@
 ## ModelData
 Contains data used by Learner and Predictor objects. Provides functions for tokenizing and scaling data, training splits, as well as converting data to format suitable for Keras model input.
+## Example
+```
+import pandas as pd
+from nutshell import ModelData
+
+data = ModelData(pd.read_csv('titanic_train.csv'))
+data.category_columns = ['Pclass', 'Sex', 'Embarked']
+data.numeric_columns = ['Age', 'SibSp', 'Parch', 'Fare']
+data.label_column = 'Survived'
+data.prepare_data()
+data.split_data(shuffle=True)
+```
 
 ### Constructor
-(input_data [pandas dataframe], settings_filename='')
+(input_data [pandas dataframe], settings_filename)
 
 Pass a pandas dataframe object. Optionally, pass the filename of a previously saved settings file. Do not include the .pkl extention.
 
