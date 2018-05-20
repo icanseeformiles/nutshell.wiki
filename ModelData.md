@@ -28,9 +28,9 @@ Pass a pandas dataframe object. Optionally, pass the filename of a previously sa
 
 ### Methods
 
-* **prepare_data**() - Builds a new pandas dataframe from the input_data with columns specified in category_columns, numeric_columns and label_column. Tokenizes all category columns into an integer index used to build embedding layers. Imputes (replace null values with mean value) and scales all numeric values.
+* **prepare_data**(reset_metadata=False) - Builds a new pandas dataframe from the input_data with columns specified in category_columns, numeric_columns and label_column. Tokenizes all category columns into an integer index used to build embedding layers. Imputes (replace null values with mean value) and scales all numeric values. reset_metadata flag determines whether imputers, scalers, and tokenization maps will be re-built if they already exist. If they don't exist, they will always be re-built. Saved metadata can be loaded from a previously saved file with load_settings() or by passing a settings_filename value at instantiation.
 * **split_data**(shuffle=True) - Splits prep_data into arrays into training and validation sets based on the value in validation_split property. The validation set will not be made larger than the value in the max_validation property. 
-* add_false_rows()
+* **add_false_rows**(deface_columns, percent_of_sequence=.15) - For manufacturing false examples in a binary (true/false) model. Copies all examples in prep_data 
 * save_settings()
 * load_settings()
 * write_csv()
