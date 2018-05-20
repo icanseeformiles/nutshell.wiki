@@ -9,7 +9,7 @@ import pandas as pd
 from nutshell import ModelData, Learner
 
 data = ModelData(pd.read_csv('titanic_train.csv'))
-data.category_columns = ['Survived', 'Pclass', 'Sex', 'Embarked']
+data.category_columns = ['Pclass', 'Sex', 'Embarked']
 data.numeric_columns = ['Age', 'SibSp', 'Parch', 'Fare']
 data.label_column = 'Survived'
 data.prepare_data()
