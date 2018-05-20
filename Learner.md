@@ -3,6 +3,23 @@ Provides properties and methods for constructing and training a new Keras model.
 
 The output can be binary, numeric, or categorical. Also, the final Dense layer can be used to expose a vector representation of the input.
 
+## Example
+```
+import pandas as pd
+from nutshell import ModelData, Learner
+
+data = ModelData(pd.read_csv('titanic_train.csv'))
+data.category_columns = ['Survived', 'Pclass', 'Sex', 'Embarked']
+data.numeric_columns = ['Age', 'SibSp', 'Parch', 'Fare']
+data.label_column = 'Survived'
+data.prepare_data()
+data.split_data(shuffle=True)
+
+learner = Learner(data)
+learner.build_model()
+learner.train_model(filename='titanic', epochs=10)
+```
+
 ### Constructor
 ([[modeldata|ModelData]])
 
