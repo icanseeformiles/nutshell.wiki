@@ -1,6 +1,8 @@
 # nutshell
 A tiny python library for building quick deep learning prototypes with Keras
 
+[[Object Model|Object Model]]
+
 ## Summary
 
 A small python library to help reduce the coding and debugging time required to build and train a Keras deep learning model.
