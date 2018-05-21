@@ -27,5 +27,5 @@ Pass the filename of the saved Keras model. Do not include .h5 extension. Also p
 
 ### Methods
 * **score**() - Makes predictions based on input data and places score values in score_column.
-* **encode*(include_keys=True) - Instead of making predictions that return a single score, return a list of representation vectors in a format suitable to pass to [[Representation|Representation]] class constructor. 
-* **encoder_model*() - Returns a Keras model with the output layer removed, leaving the output of the final Dense layer of the model. This can be used to create an encoding of the input data. The number of factors in this layer is set with Learner.output_factors
+* **encode**(include_keys=True) - Instead of making predictions that return a single score, return a list of representation vectors in a format suitable to pass to [[Representation|Representation]] class constructor. 
+* **encoder_model**() - Returns a Keras model with the output layer removed, leaving the output of the final Dense layer of the model. This can be used to create an encoding of the input data. The number of factors in this layer is set with Learner.output_factors
