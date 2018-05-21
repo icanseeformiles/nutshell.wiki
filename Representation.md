@@ -3,12 +3,11 @@ Provides functions to manipulate embedding vectors - such as dimensionality redu
 
 ## Example
 ```
-import pandas as pd
-from nutshell import ModelData, Predictor
+from nutshell import Representation
 
-test_data = ModelData(pd.read_csv('titanic_test.csv'), settings_filename = 'titanic_settings')
-test_data.prepare_data()
-predictor = Predictor('titanic_model', test_data)
+embarked_embeddings = learner.extract_embedding('Embarked')
+embarked_representation = Representation(embarked_embeddings)
+embarked_representation.calculate_clusters(5)
 ```
 
 ### Constructor
