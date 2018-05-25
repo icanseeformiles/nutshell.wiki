@@ -20,6 +20,7 @@ Pass a pandas dataframe object. Optionally, pass the filename of a previously sa
 
 ### Properties
 * **label_column** - Name of column in input data that holds the label value
+* **label_type** - Valid values are 'binary', 'numeric', and 'category'. binary: labels should be 0 or 1. numeric: labels can be any integer or floating point number. category: index of label category value
 * **key_column** - (Optional) Name of column that uniquely represents each row in input data. This value is included in prep_data even if it is not a feature or a label. Useful as a reference back to source data.
 * **category_columns** - List of column names holding any values not intended to be used as a number e.g. words or id numbers. Values will be tokenized into integer id values.
 * **numeric_columns** - List of column names holding numeric measure values e.g. dollar amounts, counts. Note that extreme outlier values can detract from model performance. Values will be scaled. Missing values will be imputed with the mean value for each column. The label column will not be scaled. 
