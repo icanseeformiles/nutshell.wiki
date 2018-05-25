@@ -28,7 +28,6 @@ Pass an existing [[ModelData|ModelData]] object populated with data prepared and
 ### Properties
 * **modeldata** - Reference to [[ModelData|ModelData]] object passed at instantiation
 * **hidden_layers** - Number of hidden dense/lstm-dropout layer pairs to include in model. default = 2
-* **label_type** - Valid values are 'binary', 'numeric', and 'category'. binary: labels should be 0 or 1. numeric: labels can be any integer or floating point number. category: index of label category value
 * **model** - a Keras Model object - set during the build_model() method or set by user.
 * **category_inputs** -  List of categorical input columns not including label column
 * **category_factors** - Dictionary - the number of embedding factors to include in the model for each category_input column. Default values are set when modeldata is passed at instantiation. These values can be modified manually e.g. learner.category_factors['state'] = 5 to create an embedding layer with 5 factors for the _state_ input.
