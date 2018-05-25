@@ -20,7 +20,6 @@ Pass the filename of the saved Keras model. Do not include .h5 extension. Also p
 * **model** - Keras model object loaded during instantiation
 * **modeldata** - [[ModelData|ModelData]] object passed during instantiation
 * **score_column** - Column that the prediction will be placed in during score() method. Default = 'score'
-* **labeltype** - Currently only 'binary' is supported
 * **features** - Input features converted to Keras input format. Set automatically at instantiation.
 * **gpu** - See Learner.GPU -  Default = False
 * **batch_size** - See Learner.batch_size - Default = 32
